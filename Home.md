@@ -21,4 +21,4 @@ ece.compute(platt.transform(conf), acc)
 ```
 
 # Garrus profiler:
-## TBD
+> ## In development (Pandas Profiling fork)
