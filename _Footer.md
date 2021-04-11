@@ -8,7 +8,8 @@ Garrus provides tools for high quality confidence estimation, helping networks t
 pip install -U garrus
 ```
 ```python
-from garrus.metrics import *
-from garrus.calibration.scaling import *
-from garrus.calibration.binning import *
+from garrus.metrics import ECE
+
+ece = ECE(n_bins=10)
+ece.compute(conf, acc)
 ```
