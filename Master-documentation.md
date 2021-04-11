@@ -94,3 +94,16 @@ from garrus.metrics import ECE
 ### Histogram
 
 ### Isotonic Regression
+
+# Confidence Regularization:
+
+## Losses:
+
+### Correctness Ranking Loss
+
+### Focal Entropy Penalized Loss
+
+# Networks:
+### ConfidNet
+
+### GarrusNet
