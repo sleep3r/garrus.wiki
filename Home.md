@@ -19,3 +19,6 @@ platt = PlattCalibration()
 platt.fit(conf, acc)
 ece.compute(platt.transform(conf), acc)
 ```
+
+## Garrus profiler:
+### TBD
