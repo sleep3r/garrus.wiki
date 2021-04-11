@@ -38,20 +38,44 @@ from garrus.metrics import ECE
 ```
 
 ### NLL
+```python
+from garrus.metrics import ECE
+```
 
 ### Brier
+```python
+from garrus.metrics import ECE
+```
 
 ## Ranking:
 ### AURC
+```python
+from garrus.metrics import ECE
+```
 
 ### E-AURC
+```python
+from garrus.metrics import ECE
+```
 
 ### AUPRE
+```python
+from garrus.metrics import ECE
+```
 
 ### FPR-n%-TPR
+```python
+from garrus.metrics import ECE
+```
 
 # Visualizations:
 ## Reliability Diagram
+```python
+from garrus.metrics import ECE
+```
 
 ## Confidence Histogram
+```python
+from garrus.metrics import ECE
+```
 
