@@ -29,70 +29,112 @@
   * [GarrusNet](https://github.com/sleep3r/garrus/wiki/Master-documentation#garrusnet)
 
 # Metrics:
-
 ## Calibration:
 
 * ### ECE
 ```python
 from garrus.metrics import ECE
+
+
+ece = ECE(n_bins=10)
+ece.compute(confidences, accuracies)
 ```
 
 * ### NLL
 ```python
 from garrus.metrics import NLL
+
+
+nll = NLL()
+nll.compute(confidences, accuracies)
 ```
 
 * ### Brier
 ```python
 from garrus.metrics import Brier
+
+
+brier = Brier()
+brier.compute(confidences, accuracies)
 ```
 
 ## Ranking:
 * ### AURC
 ```python
 from garrus.metrics import AURC
+
+
+aurc = AURC()
+aurc.compute(confidences, accuracies)
 ```
 
 * ### E-AURC
 ```python
 from garrus.metrics import EAURC
+
+eaurc = EAURC()
+eaurc.compute(confidences, accuracies)
 ```
 
 * ### AUPRE
 ```python
 from garrus.metrics import AUPRE
+
+
+aupre = AUPRE()
+aupre.compute(confidences, accuracies)
 ```
 
 * ### FPR-n%-TPR
 ```python
 from garrus.metrics import FPRnTPR
+
+
+fpr_n_tpr = FPRnTPR()
+fpr_n_tpr.compute(confidences, accuracies, n=0.95)
 ```
 
 # Visualizations:
 * ## Reliability Diagram
 ```python
 from garrus.visualizations import ReliabilityDiagram
+
+
+rel_diagram = ReliabilityDiagram(n_bins=10, plot_h=650, plot_h=800)
+rel_diagram.plot(confidences, accuracies)
 ```
 
 * ## Confidence Histogram
 ```python
 from garrus.visualizations import ConfidenceHistogram
+
+
+conf_hist = ReliabilityDiagram(n_bins=10, plot_h=650, plot_h=800)
+conf_hist.plot(confidences, accuracies)
 ```
 
 # Garrus Profiling:
-* ### In Development (fork of Pandas Profiling)
+> ### In Development (fork of Pandas Profiling)
 
 # Confidence Calibration:
 ## Scaling:
 
 * ### Platt
 ```python
-from garrus.calibrations.scaling import PlattCalibration
+from garrus.calibrations.scaling import Platt
+
+
+platt = Platt()
+platt.fit(confidences, accuracies).transform(confidences)
 ```
 
 * ### Temperature
 ```python
 from garrus.calibrations.scaling import Temperature
+
+
+temp = Temperature()
+temp.fit(confidences, accuracies).transform(confidences)
 ```
 
 ## Binning:
@@ -100,11 +142,19 @@ from garrus.calibrations.scaling import Temperature
 * ### Histogram
 ```python
 from garrus.calibrations.binning import HistogramBinning
+
+
+hist_binning = HistogramBinning(n_bins=10)
+hist_binning.fit(confidences, accuracies).transform(confidences)
 ```
 
 * ### Isotonic Regression
 ```python
 from garrus.calibrations.binning import IsotonicRegression
+
+
+isotonic = IsotonicRegression()
+isotonic.fit(confidences, accuracies).transform(confidences)
 ```
 
 # Confidence Regularization:
@@ -112,14 +162,14 @@ from garrus.calibrations.binning import IsotonicRegression
 ## Losses:
 
 * ### Correctness Ranking Loss
-[Paper](https://arxiv.org/abs/2007.01458)
+> [Paper](https://arxiv.org/abs/2007.01458)
 
 * ### Focal Entropy Penalized Loss
-[Paper](https://arxiv.org/pdf/1909.13550.pdf)
+> [Paper](https://arxiv.org/pdf/1909.13550.pdf)
 
 # Networks:
 * ## ConfidNet
-[Paper](https://arxiv.org/pdf/1911.00068.pdf)
+> [Paper](https://arxiv.org/pdf/1911.00068.pdf)
 
 * ## GarrusNet
-In development
+> In development
