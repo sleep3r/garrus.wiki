@@ -1,5 +1,5 @@
 #### [Home](https://github.com/sleep3r/garrus/wiki)
 
-#### [Docs[master]]()
+#### [Docs[master]](https://github.com/sleep3r/garrus/wiki/Master-documentation)
 
-#### [Docs[develop]]()
+#### [Docs[develop]](https://github.com/sleep3r/garrus/wiki/Develop-documentation)
