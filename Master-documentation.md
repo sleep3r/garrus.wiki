@@ -80,7 +80,7 @@ from garrus.visualizations import ConfidenceHistogram
 ```
 
 # Garrus Profiling:
-### In Development (fork of Pandas Profiling)
+* ### In Development (fork of Pandas Profiling)
 
 # Confidence Calibration:
 ## Scaling:
