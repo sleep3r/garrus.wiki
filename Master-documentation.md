@@ -1,3 +1,31 @@
+## Contents:
+* Metrics:
+  * Calibration:
+    * ECE
+    * NLL
+    * Brier
+  * Ranking:
+    * AURC
+    * E-AURC
+    * AUPRE
+    * FPR-n%-TPR
+* Visualizations:
+  * Reliability Diagram
+  * Confidence Histogram
+* Garrus Profiling
+* Confidence Calibration:
+  * Scaling:
+    * Platt
+    * Temperature
+  * Binning:
+    * Histogram
+    * Isotonic Regression
+* Confidence Regularization:
+  * Losses:
+    * Correctness Ranking Loss
+    * Focal Entropy Penalized Loss
+
+
 ## Metrics:
 
 ### ECE
