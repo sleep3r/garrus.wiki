@@ -42,13 +42,13 @@ from garrus.metrics import ECE
 ### Brier
 
 ## Ranking:
-#### AURC
+### AURC
 
-#### E-AURC
+### E-AURC
 
-#### AUPRE
+### AUPRE
 
-#### FPR-n%-TPR
+### FPR-n%-TPR
 
 # Visualizations:
 ## Reliability Diagram
