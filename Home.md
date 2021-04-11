@@ -1,10 +1,10 @@
-## Docs:
+# Docs:
 > [Master documentation](https://github.com/sleep3r/garrus/wiki/Master-documentation)
 
 > [Develop documentation](https://github.com/sleep3r/garrus/wiki/Develop-documentation)
 
 
-## Getting started:
+# Getting started:
 ```bash 
 pip install -U garrus
 ```
@@ -20,5 +20,5 @@ platt.fit(conf, acc)
 ece.compute(platt.transform(conf), acc)
 ```
 
-## Garrus profiler:
-### TBD
+# Garrus profiler:
+## TBD
