@@ -7,7 +7,6 @@ Garrus provides tools for high quality confidence estimation, helping networks t
 ```bash 
 pip install -U garrus
 ```
-
 ```python
 from garrus.metrics import *
 from garrus.calibration.scaling import *
