@@ -1,7 +1,7 @@
 ## Docs:
-> [Master documentation]()
+> [Master documentation](https://github.com/sleep3r/garrus/wiki/Master-documentation)
 
-> [Develop documentation]()
+> [Develop documentation](https://github.com/sleep3r/garrus/wiki/Develop-documentation)
 
 
 ## Getting started:
