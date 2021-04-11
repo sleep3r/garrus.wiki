@@ -122,4 +122,4 @@ from garrus.calibrations.binning import IsotonicRegression
 [Paper](https://arxiv.org/pdf/1911.00068.pdf)
 
 * ## GarrusNet
-* In development
+In development
