@@ -1,4 +1,4 @@
-## Contents:
+# Contents:
 * [Metrics:]()
   * [Calibration:]()
     * [ECE]()
@@ -28,7 +28,9 @@
   * [ConfidNet]()
   * [GarrusNet]()
 
-## Metrics:
+# Metrics:
+
+## Calibration:
 
 ### ECE
 ```python
