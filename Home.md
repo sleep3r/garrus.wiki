@@ -1,3 +1,8 @@
+## Docs:
+> [Master documentation]()
+
+> [Develop documentation]()
+
 ## Overview:
 Garrus is a python framework for better confidence estimate of deep neural networks. Modern networks are overconfident estimators, that makes themselves unreliable and therefore limits the deployment of them in safety-critical applications.
 
@@ -13,8 +18,3 @@ from garrus.metrics import ECE
 ece = ECE(n_bins=10)
 ece.compute(conf, acc)
 ```
-
-## Docs:
-> [Master documentation]()
-
-> [Develop documentation]()
