@@ -32,49 +32,49 @@
 
 ## Calibration:
 
-### ECE
+* ### ECE
 ```python
 from garrus.metrics import ECE
 ```
 
-### NLL
+* ### NLL
 ```python
 from garrus.metrics import NLL
 ```
 
-### Brier
+* ### Brier
 ```python
 from garrus.metrics import Brier
 ```
 
 ## Ranking:
-### AURC
+* ### AURC
 ```python
 from garrus.metrics import AURC
 ```
 
-### E-AURC
+* ### E-AURC
 ```python
 from garrus.metrics import EAURC
 ```
 
-### AUPRE
+* ### AUPRE
 ```python
 from garrus.metrics import AUPRE
 ```
 
-### FPR-n%-TPR
+* ### FPR-n%-TPR
 ```python
 from garrus.metrics import FPRnTPR
 ```
 
 # Visualizations:
-## Reliability Diagram
+* ## Reliability Diagram
 ```python
 from garrus.visualizations import ReliabilityDiagram
 ```
 
-## Confidence Histogram
+* ## Confidence Histogram
 ```python
 from garrus.visualizations import ConfidenceHistogram
 ```
@@ -85,24 +85,24 @@ from garrus.visualizations import ConfidenceHistogram
 # Confidence Calibration:
 ## Scaling:
 
-### Platt
+* ### Platt
 ```python
 from garrus.calibrations.scaling import PlattCalibration
 ```
 
-### Temperature
+* ### Temperature
 ```python
 from garrus.calibrations.scaling import Temperature
 ```
 
 ## Binning:
 
-### Histogram
+* ### Histogram
 ```python
 from garrus.calibrations.binning import HistogramBinning
 ```
 
-### Isotonic Regression
+* ### Isotonic Regression
 ```python
 from garrus.calibrations.binning import IsotonicRegression
 ```
@@ -111,15 +111,15 @@ from garrus.calibrations.binning import IsotonicRegression
 
 ## Losses:
 
-### Correctness Ranking Loss
+* ### Correctness Ranking Loss
 [Paper](https://arxiv.org/abs/2007.01458)
 
-### Focal Entropy Penalized Loss
+* ### Focal Entropy Penalized Loss
 [Paper](https://arxiv.org/pdf/1909.13550.pdf)
 
 # Networks:
-## ConfidNet
+* ## ConfidNet
 [Paper](https://arxiv.org/pdf/1911.00068.pdf)
 
-## GarrusNet
+* ## GarrusNet
 * In development
