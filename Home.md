@@ -17,6 +17,5 @@ ece.compute(conf, acc)
 
 platt = PlattCalibration()
 platt.fit(conf, acc)
-conf_cal = platt.transdform(conf)
-ece.compute(conf_cal, acc)
+ece.compute(platt.transdform(conf), acc)
 ```
