@@ -79,3 +79,18 @@ from garrus.metrics import ECE
 from garrus.metrics import ECE
 ```
 
+# Garrus Profiling:
+### TBD
+
+# Confidence Calibration:
+## Scaling:
+
+### Platt
+
+### Temperature
+
+## Binning:
+
+### Histogram
+
+### Isotonic Regression
