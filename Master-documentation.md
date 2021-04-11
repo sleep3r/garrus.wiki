@@ -104,6 +104,6 @@ from garrus.metrics import ECE
 ### Focal Entropy Penalized Loss
 
 # Networks:
-### ConfidNet
+## ConfidNet
 
-### GarrusNet
+## GarrusNet
