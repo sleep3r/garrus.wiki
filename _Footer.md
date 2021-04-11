@@ -4,6 +4,12 @@ Garrus is a python framework for better confidence estimate of deep neural netwo
 Garrus provides tools for high quality confidence estimation, helping networks to know correctly what they do not know.
 
 ## Getting started:
-`pip install -U garrus`
+```bash 
+pip install -U garrus
+```
 
-`import garrus`
+```python
+from garrus.metrics import *
+from garrus.calibration.scaling import *
+from garrus.calibration.binning import *
+```
