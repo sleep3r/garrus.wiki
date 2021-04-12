@@ -12,6 +12,7 @@ pip install -U garrus
 from garrus.metrics import ECE
 from garrus.calibrations.scaling import PlattCalibration
 
+
 ece = ECE(n_bins=10)
 ece.compute(conf, acc)
 
